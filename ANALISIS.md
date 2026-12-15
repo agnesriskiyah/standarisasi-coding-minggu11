@@ -4,18 +4,17 @@
 
 Berdasarkan skenario, terdapat beberapa masalah dalam proses pengembangan perangkat lunak:
 
-| # | Masalah | Dampak |
-|---|---------|--------|
-| 1 | Tidak ada branch strategy | Konflik merge dan branch main sering rusak |
-| 2 | Tidak ada code review | Kode berkualitas rendah dapat masuk ke project |
-| 3 | Tidak ada CI/CD | Bug tidak terdeteksi sebelum production |
-| 4 | Test coverage hanya 25% | Regresi tidak terdeteksi |
-| 5 | Tidak ada quality gate | Tidak ada standar minimum kualitas kode |
+| #   | Masalah                   | Dampak                                         |
+| --- | ------------------------- | ---------------------------------------------- |
+| 1   | Tidak ada branch strategy | Konflik merge dan branch main sering rusak     |
+| 2   | Tidak ada code review     | Kode berkualitas rendah dapat masuk ke project |
+| 3   | Tidak ada CI/CD           | Bug tidak terdeteksi sebelum production        |
+| 4   | Test coverage hanya 25%   | Regresi tidak terdeteksi                       |
+| 5   | Tidak ada quality gate    | Tidak ada standar minimum kualitas kode        |
 
 ### Akar Masalah
 
 Kurangnya standarisasi proses integrasi kode. Semua developer bekerja tanpa kontrak yang jelas tentang bagaimana kode diintegrasikan.
-
 
 ## 2. Standar yang Harus Diterapkan Pertama
 
@@ -38,7 +37,6 @@ Kurangnya standarisasi proses integrasi kode. Semua developer bekerja tanpa kont
 
 - **Alasan:** Setelah budaya standarisasi terbentuk, otomasi quality gate dapat diterapkan secara penuh.
 - **Aksi:** Terapkan coverage threshold pada CI dan auto-deploy ke staging.
-
 
 ## 3. Roadmap 3 Bulan
 
@@ -66,13 +64,12 @@ Kurangnya standarisasi proses integrasi kode. Semua developer bekerja tanpa kont
 - [ ] Dokumentasi standar lengkap.
 - [ ] Retrospective dan mengukur jumlah bug production.
 
-
 ## 4. Metrik Keberhasilan
 
-| Metrik | Baseline | Target 3 Bulan |
-|---|---|---|
-| Test coverage | 25% | ≥70% |
-| Bug production/minggu | ~5 | ≤1 |
-| Waktu merge PR | ? | <1 hari |
-| Broken main/bulan | ? | 0 |
-| Waktu code review | ? | <4 jam |
+| Metrik                | Baseline | Target 3 Bulan |
+| --------------------- | -------- | -------------- |
+| Test coverage         | 25%      | ≥70%           |
+| Bug production/minggu | ~5       | ≤1             |
+| Waktu merge PR        | ?        | <1 hari        |
+| Broken main/bulan     | ?        | 0              |
+| Waktu code review     | ?        | <4 jam         |
